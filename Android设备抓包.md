@@ -6,7 +6,7 @@ https://blog.csdn.net/weixin_42428631/article/details/80642436
 
 https://www.cnblogs.com/mawenqiangios/p/8270238.html
 
-2. https 抓包：Charles安装完证书后，还不能正常使用，默认是不被信任的，需要进入“钥匙串访问”，双击charles证书，在信任一栏中选择“始终信任”之后才能正常使用
+2. https 抓包：Mac上通过Charles安装完证书后，还不能正常使用，默认是不被信任的，需要进入“钥匙串访问”，双击charles证书，在信任一栏中选择“始终信任”之后才能正常使用
 
 # Android电视盒子设置WIFI代理.
 **确保盒子跟Mac在同一个网络中**
