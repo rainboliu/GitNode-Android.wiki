@@ -22,7 +22,7 @@
         x + y
     }
 
-3. lamada表达式
+3. Lambda表达式
 > 
     { x: Int, y: Int -> x + y }
 
@@ -35,7 +35,7 @@
     函数做为返回值：（Int）->((Int)->Int) 或者 (Int) -> Int -> Int
     函数类型可空：((Int)->Int)?
 
-5. 高阶函数：以函数做为形参或返回值的函数
+5. 高阶函数：以函数做为形参或返回值的函数, 是Kotlin函数式编程的基石
 > 
     fun sum(x: int) = { y: int -> x + y }
 > 使用：sum(1)(2)
