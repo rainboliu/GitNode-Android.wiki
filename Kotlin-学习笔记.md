@@ -16,3 +16,26 @@
 
 > * 函数参数类型不能省略，非Unit函数返回值类型不可省略
 
+2. 匿名函数
+> 
+    fun(x: Int, y: Int) : Int {
+        x + y
+    }
+
+3. lamada表达式
+> 
+    { x: Int, y: Int -> x + y }
+
+4. 函数的类型
+> 
+    无参：() -> Unit
+    有参：(Int, Int) -> Int  或者 (x: Int, y: Int) -> Int
+    参数可空：(x: Int, y: Int?) -> Int
+    函数做为形参：((Int)->Int) -> Int
+    函数做为返回值：（Int）->((Int)->Int) 或者 (Int) -> Int -> Int
+    函数类型可空：((Int)->Int)?
+
+5. 高阶函数：以函数做为形参或返回值的函数
+> 
+    fun sum(x: int) = { y: int -> x + y }
+> 使用：sum(1)(2)
