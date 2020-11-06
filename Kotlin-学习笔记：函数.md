@@ -55,5 +55,5 @@
 > 
     infix fun Int.times(str: String) = str.repeat(this)
     println(2 times "Hello ")  // 调用infix fun, 输出 "Hello Hello "
-> **注意：** 并没有真正的在类中增加一个成员函数
+> **注意：** 并没有真正的在类中增加一个成员函数，所以超出了该函数的作用范围就不能使用了
 
