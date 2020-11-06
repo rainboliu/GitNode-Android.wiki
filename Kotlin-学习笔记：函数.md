@@ -54,6 +54,12 @@
 6. 扩展函数：infix fun
 > 
     infix fun Int.times(str: String) = str.repeat(this)
-    println(2 times "Hello ")  // 调用infix fun, 输出 "Hello Hello "
+> 使用：println(2 times "Hello ")  // 输出 "Hello Hello "
 > **注意：** 并没有真正的在类中增加一个成员函数，所以超出了该函数的作用范围就不能使用了
 
+7. 操作符重载函数：operator fun
+> 
+    operator fun Int.times(str: String) = str.repeat(this)
+> 使用：println(2 * "Hello ")  // 输出 "Hello Hello "
+> 
+> 参考：操作符与函数的对应关系：[bracket-access syntax](https://kotlinlang.org/docs/reference/operator-overloading.html?&_ga=2.94348181.904008356.1604629978-625979770.1604629978#indexed)
