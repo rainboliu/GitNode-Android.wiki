@@ -2,14 +2,17 @@
 ## 函数
 1. 基本函数语法
 > 
-    fun sum(x : int, y : int) : int {
+    fun sum(x: int, y: int) : int { // 返回值类型不能省略
         return x + y
     }
 > 可以省略return, 最后一行作为返回值：
 
-    fun sum(x : int, y : int) : int {
+    fun sum(x: int, y: int) : int { // 返回值类型不能省略
        x + y
     }
+> 可以省略 {},用 = 代替：
+
+    fun sum(x: int, y: int) = x + y  // Kotlin会自动推导返回值类型，= 后面不要有{}，否则就成为Lambda表达式了
 
 
 **注意：**
