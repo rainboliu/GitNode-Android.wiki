@@ -51,15 +51,31 @@
     fun sum(x: int) = { y: int -> x + y }
 > 使用：sum(1)(2)
 
-6. 扩展函数：infix fun
+5. 扩展函数：infix fun
 > 
     infix fun Int.times(str: String) = str.repeat(this)
 > 使用：println(2 times "Hello ")  // 输出 "Hello Hello "
 > **注意：** 并没有真正的在类中增加一个成员函数，所以超出了该函数的作用范围就不能使用了
 
-7. 操作符重载函数：operator fun
+6. 操作符重载函数：operator fun
 > 
     operator fun Int.times(str: String) = str.repeat(this)
 > 使用：println(2 * "Hello ")  // 输出 "Hello Hello "
 > 
 > 参考：操作符与函数的对应关系：[bracket-access syntax](https://kotlinlang.org/docs/reference/operator-overloading.html?&_ga=2.94348181.904008356.1604629978-625979770.1604629978#indexed)
+
+7. 变长参数：vararg
+> 
+    fun printAll(vararg messages: String) {
+        for (str in messages) println(str)
+    }
+    printAll("A", "B", "C")
+    
+    fun printAllWithPrefix(vararg messages: String, prefix: String) {
+        for (str in messages) println(prefix + str)
+    }
+    printAllWithPrefix("A", "B", "C", prefix = "m-") // 参数prefix需要显示指定
+
+    fun log(varargs messages: String) {
+        printAll(*messages)  // 透传变长参数
+    }
