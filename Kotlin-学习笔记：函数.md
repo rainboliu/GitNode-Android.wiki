@@ -2,7 +2,7 @@
 ## 函数
 1. 基本函数语法
 > 
-    fun sum(x: int, y: int) : int { // 返回值类型不能省略
+    fun sum(x: int, y: int) : int { // 返回值类型不能省略,否则认为返回值是Unit类型，编译会报错
         return x + y
     }
 > 可以省略return, 最后一行作为返回值：
