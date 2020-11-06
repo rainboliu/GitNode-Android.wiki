@@ -12,7 +12,7 @@
     }
 > 可以省略 {},用 = 代替：
 
-    fun sum(x: int, y: int) = x + y  // Kotlin会自动推导返回值类型，**= 后面不要有{}，否则就成为Lambda表达式了**
+    fun sum(x: int, y: int) = x + y  // Kotlin会自动推导返回值类型，= 后面不要有{}，否则就成为Lambda表达式了
 
 
 **注意：**
