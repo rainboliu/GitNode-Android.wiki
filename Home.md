@@ -6,4 +6,4 @@ Android 技术栈学习笔记
 
 # Kotlin
 ## 基础语法
-1. [函数](https://github.com/rainboliu/GitNode-Android/wiki/Kotlin-学习笔记-——-函数)
+1. [函数](https://github.com/rainboliu/GitNode-Android/wiki/Kotlin-学习笔记：函数)
