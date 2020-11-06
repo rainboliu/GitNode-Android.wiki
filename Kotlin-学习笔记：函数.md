@@ -15,7 +15,7 @@
     fun sum(x: int, y: int) = x + y  // Kotlin会自动推导返回值类型，= 后面不要有{}，否则就成为Lambda表达式了
 > 默认参数值：
 
-    fun toInt(str: String, defaultVal: int = 0) {
+    fun toInt(str: String, defaultVal: int = 0): int {
         // todo
         return val;
     }
