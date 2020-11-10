@@ -37,5 +37,9 @@
 
 * 使用阻塞队列：BlockingQueue
 > javaSE5.0版本中新增的java.util.concurrent包提供了一系列并发工具
+> * ArrayBlockingQueue/LinkedBlockingQueue
+> * DelayQueue
+> * PriorityBlockingQueue
+> * ...
 
 * 使用原子变量：java.util.concurrent.atomic
