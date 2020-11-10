@@ -2,7 +2,7 @@
 ## 创建一个线程
 * 方法一：通过实现Runnable接口
 * 方法二：继承Thread类，重写run方法
-* 方法三：通过Callable接口以及FutureTask类实现
+* 方法三：通过Callable接口以及FutureTask(或者ExecutorService)类实现
 ## 线程状态
 * 新建状态：Thread对象创建时的状态，直到调用start
 * 就绪状态：调用Thread.start()后进入该状态，线程被插入到就绪队列中，等待JVM中线程调度器调度
