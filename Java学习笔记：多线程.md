@@ -58,4 +58,4 @@
 * 程序计数器：线程私有
 > 对于每一个线程来说，所有栈都是私有的，而堆是共享的
 
-![JMM抽象示意图](images/JMM抽象示意图.jpg)
+![JMM抽象示意图](https://github.com/rainboliu/GitNode-Android/wiki/images/JMM抽象示意图.jpg)
