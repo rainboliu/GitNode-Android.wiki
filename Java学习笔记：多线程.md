@@ -20,26 +20,32 @@
 > 
 >     public synchronized void save() {...}
 >     public static synchronized void test() {...}
-
 * synchronized代码块：
 > 
 >     synchronized(object) {...}
-
 * 使用volatile修饰变量
 > volatile关键字告诉虚拟机该变量可能会被其他线程刷新，因此每次使用时都会重新计算，而不是使用寄存器中的值
 > volatile不用用来修饰final 变量
 > 
 >     public volatile int count = 0;
-
 * 重入锁(ReentrantLock)
-
 * 使用局部变量：ThreadLocal类管理的变量，线程间是相互独立的，互不影响
-
 * 使用阻塞队列：BlockingQueue
 > javaSE5.0版本中新增的java.util.concurrent包提供了一系列并发工具
 > * ArrayBlockingQueue/LinkedBlockingQueue
 > * DelayQueue
 > * PriorityBlockingQueue
 > * ...
-
 * 使用原子变量：java.util.concurrent.atomic
+
+## 线程间通信
+* 锁与同步: synchronized
+* 等待/通知机制: Object.wait()/notify()/notifyAll()
+* 信号量: Semaphore
+> 可以用volatile变量模拟信号量模型，需要注意的是volatile变量需要进行原子操作
+* 管道: PipedWriter/PipedReader, PipedOutputStream/PipedInputStream
+* 其他：
+> 1. Thread.join()
+> 2. Thread.sleep(): 与wait不同的是，sleep不会释放当前锁；wait需要放在同步代码块或同步方法中，sleep随时可以使用；sleep必须指定时间，wait可以不指定
+> 3. ThreadLocal与InheritableThreadLocal
+
