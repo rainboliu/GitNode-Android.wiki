@@ -10,7 +10,7 @@ https://www.cnblogs.com/mawenqiangios/p/8270238.html
 
 # Android电视盒子设置WIFI代理.
 **确保盒子跟Mac在同一个网络中**
-## 方式一：
+## 方式一：（不一定能打开原生的设置页面）
 1. adb shell am start -n com.android.settings/com.android.settings.Settings. 打开设置界面
 2. 进入Wifi页面，遥控器长按当前连接的wifi，选择“修改网络”-> "高级选项" , "代理"选择“手动”，服务器地址配置为Mac的IP地址，端口设置为8888（charles默认为8888，可以修改），保存后，charles会有弹出框，点选allow
 ## 方式二：
